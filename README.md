@@ -20,7 +20,7 @@ A video game that looks and plays like an open-world driving game, but whose mis
 
 ## Highlights
 
-- **Project leadership.** Co-led AVVA from June 2023 to December 2024 at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). I owned the concept, requirements, roadmap and sprint planning, and supervised the developers. [My role](#my-role)
+- **Project leadership.** Co-led AVVA from June 2023 to December 2024 at the Institute of Product Engineering (IPEK), Karlsruhe Institute of Technology (KIT). Together with the second project lead, I shaped the concept, requirements, roadmap and sprint planning, and supervised the developers. [My role](#my-role)
 - **Product concept.** Turned a validation problem (critical scenarios are rare on real roads) into a game: players are entertained, and the gameplay produces the data. [The idea](#the-idea)
 - **Team building.** The development team grew out of bachelor theses we defined and supervised; the strongest students were then hired as student research assistants and stayed on the project for two years. [Team](#team)
 - **Follow-up project.** Led ValKIT (2024), a KIT-funded project of IPEK and KASTEL (Institute of Information Security and Dependability) that used AVVA as the shared environment for conflict detection. [ValKIT](#valkit-conflict-detection-on-a-shared-validation-platform)
@@ -33,7 +33,7 @@ A video game that looks and plays like an open-world driving game, but whose mis
 | 06/2023 – 12/2024 | AVVA | Co-lead |
 | 01/2024 – 12/2024 | ValKIT | Project lead |
 
-I did not write the game code. My work was to decide what AVVA should be, why, and in which order it gets built:
+I did not write the game code. AVVA had two project leads, and we did this work together: deciding what AVVA should be, why, and in which order it gets built.
 
 - **Requirements and game concept.** Which situations the game must provoke, which roles and missions do that while staying fun, and which data the backend must record.
 - **Roadmap and milestones.** From a single-player prototype on a proving-ground map to a multiplayer city with mini-games, critical-scenario detection and export.
@@ -132,8 +132,10 @@ M. Jegarian et al., "Conflict Detection in Automated Vehicle Testing Through Gam
 
 ## Acknowledgments
 
-I thank my supervisor Univ.-Prof. Dr.-Ing. Tobias Düser (IPEK, KIT), the development team at SRH University Heidelberg, and our colleagues at KASTEL.
+I thank my supervisor Univ.-Prof. Dr.-Ing. Tobias Düser (IPEK, KIT), the development team at SRH University Heidelberg, and our colleagues at IPEK and KASTEL.
 
 ## Rights
 
 This repository documents a project; it contains no source code. Images and the demo video show the AVVA demonstrator developed at IPEK, KIT, and are not licensed for reuse.
+
+For questions about the project and its continuation, please contact Univ.-Prof. Dr.-Ing. Tobias Düser (IPEK, KIT).
